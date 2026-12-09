@@ -1,3 +1,4 @@
+// 스터디 알림 모달
 const modal = document.querySelector(".modal");
 const modalClose = document.querySelector(".modal-close");
 
