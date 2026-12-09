@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 06. CSS의 기본
 
 - Cascading Style Sheet
@@ -959,3 +960,7 @@ color: var(--color-point, #ff6600);
 ```
 
 - 참고: [MDN CSS 변수 사용하기](https://developer.mozilla.org/ko/docs/Web/CSS/Using_CSS_custom_properties) · [var()](https://developer.mozilla.org/ko/docs/Web/CSS/var) · [:root](https://developer.mozilla.org/ko/docs/Web/CSS/:root)
+=======
+# js-basic
+506호 JS 기초 자료.
+>>>>>>> a248983ac023be24c463e0752e11fe75bc00c4f7
